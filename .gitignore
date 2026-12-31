@@ -1,0 +1,19 @@
+# Virtual environment & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Personal config & generated output
+last_config.json
+*.csv
+Sorted_*/
+
+# Large AI model binaries (downloaded via setup_models.py; >100 MB exceeds GitHub limit)
+models/*.onnx
+models/*.zip
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+*.log
